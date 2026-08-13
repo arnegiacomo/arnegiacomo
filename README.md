@@ -15,17 +15,3 @@
 **Music** → Working on that slap bass
 
 **Friluftsliv** → Out in the wild, spotting dem birds
-
----
-
-<div align="center">
-
-[![arnegiacomo.dev](https://img.shields.io/badge/arnegiacomo.dev-FFDC58?style=for-the-badge&logoColor=000000)](https://arnegiacomo.dev)
-&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-C4A1FF?style=for-the-badge&logo=linkedin&logoColor=000000)](https://www.linkedin.com/in/arne-giacomo-munthe-kaas)
-&nbsp;
-[![Email](https://img.shields.io/badge/Email-FF30CD?style=for-the-badge&logo=gmail&logoColor=000000)](mailto:arnegiacomo@gmail.com)
-&nbsp;
-![Discord](https://img.shields.io/badge/Arnegutten%234357-01FFCC?style=for-the-badge&logo=discord&logoColor=000000)
-
-</div>
